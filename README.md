@@ -40,19 +40,16 @@
 <!-- Top Social & Quick Link Badges (ADD YOUR LINKS BELOW) -->
 <p align="center">
   <!-- ADD YOUR PORTFOLIO LINK -->
-  <a href="https://your-portfolio-link.com" target="_blank">
+  <a href="https://amanyadavs.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <!-- ADD YOUR LINKEDIN LINK -->
-  <a href="https://www.linkedin.com/in/your-linkedin-username" target="_blank">
+  <a href="https://www.linkedin.com/in/amanyadav0707/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <!-- ADD YOUR RESUME LINK -->
-  <a href="https://your-resume-link.com" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
-  </a>
+  
   <!-- ADD YOUR EMAIL -->
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:aman17yadav2004@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -96,16 +93,6 @@
 
 </details>
 
-<details>
-  <summary><b>🎯 Click to see my Current Goals & Quest Log</b></summary>
-
-- [x] Build a sleek, animated GitHub profile
-- [ ] Ship 3+ full-stack / AI-powered web projects <!-- ADD LINKS WHEN READY -->
-- [ ] Contribute to open-source UI & animation libraries
-- [ ] Master interactive 3D experiences on the web
-
-</details>
-
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="800" alt="Neon Animated Divider" />
 </p>
@@ -121,25 +108,23 @@
 <p align="center">
   <b>Languages & Frontend</b><br/><br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs" alt="Frontend Skills" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,threejs" alt="Frontend Skills" />
   </a>
 </p>
 
 <p align="center">
   <b>Backend, Databases & AI/ML</b><br/><br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,python,mongodb,postgres,firebase" alt="Backend & AI Skills" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,python,mongodb,mysql" alt="Backend & AI Skills" />
   </a>
 </p>
 
 <p align="center">
   <b>Tools, Design & Workflow</b><br/><br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,vite,docker" alt="Tools" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,vite" alt="Tools" />
   </a>
 </p>
-
-> *Tip: You can add or remove any icon IDs inside `https://skillicons.dev/icons?i=...` above!*
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="800" alt="Animated Divider" />
